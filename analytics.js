@@ -1,7 +1,7 @@
 /* Opt-in public page analytics only. */
 (function(){
 "use strict";
-var id="G-BWCY2BVZXN", key="outdoorevents_public_analytics_v1", choice=null, started=false;
+var id="G-HDWLQWF6DZ", key="outdoorevents_public_analytics_v1", choice=null, started=false;
 if(!["/outdoorevents/","/outdoorevents/index.html"].includes(location.pathname)||location.search||location.hash)return;
 try{choice=localStorage.getItem(key);}catch(e){}
 function remember(v){choice=v;try{localStorage.setItem(key,v);}catch(e){}}
